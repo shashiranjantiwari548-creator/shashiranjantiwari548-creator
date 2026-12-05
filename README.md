@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Shashiranjan Kumar Tiwari 👋
 
-<!--
-**shashiranjantiwari548-creator/shashiranjantiwari548-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Scientist | BCA (IBM) Student | Python | Machine Learning | Artificial Intelligence**
 
-Here are some ideas to get you started:
+I'm currently pursuing my BCA (IBM) at Roorkee Institute of Technology. I'm interested in Data Science, Artificial Intelligence, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, exploring data, and building projects that solve real-world problems. Alongside my studies, I have been gaining practical experience through internships, technical projects, and competitions.
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing BCA (IBM) – Expected Graduation: 2028
+- 🏫 Roorkee Institute of Technology
+- 💻 Interested in Data Science and AI/ML Engineering.
+- 🐍 Working with Python and SQL.
+- 📊 Interested in data analysis, predictive modelling, and machine learning.
+- 🤖 Building AI-powered applications and practical projects.
+- ☁️ Exploring cloud technologies.
+- 🎯 Working towards becoming a Data Scientist.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- SQL
+
+**Data Science & Analysis**
+- Pandas
+- NumPy
+- Excel
+- Power BI
+
+**Machine Learning & AI**
+- Scikit-learn
+- Random Forest
+- Logistic Regression
+- K-Means 
